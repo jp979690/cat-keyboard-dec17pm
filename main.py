@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Revision: composition re-checked at 1024x1024 before submission.
+# Revision: composition re-checked at 1024x1024; paw kept on the keys.
 """Deny Everything: a cat on a keyboard, caught in the act.
 
 Drawn in pure Python at 1024x1024: a round grey cat sits
